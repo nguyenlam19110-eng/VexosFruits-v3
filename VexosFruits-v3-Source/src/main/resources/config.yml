@@ -1,0 +1,77 @@
+settings:
+  debug: false
+  auto-save-interval-seconds: 300
+  global-skill-lockout-ms: 200
+  respect-pvp-flag: true
+  respect-scoreboard-teams: true
+  damage-multiplier: 1.0
+  particle-density: 1.0
+
+energy:
+  max-energy: 100.0
+  regen-per-second: 9.0
+  tick-interval: 4
+
+resource-pack:
+  enabled: false
+  required: false
+  url: ""
+  sha1: ""
+  prompt: "<gradient:#ff9a00:#ff3d00><bold>VEXOS FRUITS v3</bold></gradient> <gray>Tải Resource Pack 3D để thấy đầy đủ Trái Cây, Vũ Khí M1 và Kỹ Năng V1/V2!"
+
+skills:
+  # === DOUGH V1 (UNAWAKENED) ===
+  fried_dough: { damage: 6.5, cooldown: 5.5, energy: 14.0, range: 22.0 }
+  sticky_dough: { damage: 7.0, cooldown: 8.5, energy: 20.0, range: 15.0 }
+  carved_dough: { damage: 8.0, cooldown: 10.5, energy: 24.0, range: 14.0 }
+  restless_dough_barrage: { damage: 2.2, cooldown: 13.0, energy: 30.0, range: 10.0 }
+  roller_donut: { damage: 2.0, cooldown: 7.0, energy: 16.0, range: 16.0, duration-seconds: 4.0 }
+
+  # === DOUGH V2 (AWAKENED) ===
+  missile_jab: { damage: 10.0, cooldown: 6.5, energy: 16.0, range: 28.0 }
+  pastry_river: { damage: 9.5, cooldown: 10.0, energy: 24.0, range: 18.0 }
+  piercing_clothesline: { damage: 12.0, cooldown: 12.5, energy: 30.0, range: 18.0 }
+  dough_fist_fusillade: { damage: 2.8, cooldown: 15.5, energy: 36.0, range: 16.0, fists: 16 }
+  scorching_donut: { damage: 3.5, cooldown: 6.5, energy: 18.0, range: 22.0, duration-seconds: 6.0 }
+
+  # === ICE V1 (UNAWAKENED) ===
+  ice_spears: { damage: 4.5, cooldown: 5.5, energy: 14.0, range: 24.0 }
+  ice_surge: { damage: 7.5, cooldown: 8.5, energy: 20.0, range: 15.0 }
+  ice_bird: { damage: 9.0, cooldown: 11.0, energy: 26.0, range: 24.0 }
+  ice_age: { damage: 9.5, cooldown: 16.0, energy: 36.0, range: 9.5, freeze-seconds: 3.5 }
+  frost_slide: { damage: 1.5, cooldown: 6.5, energy: 14.0, range: 14.0, duration-seconds: 3.5 }
+
+  # === ICE V2 (AWAKENED) ===
+  cold_storm: { damage: 4.8, cooldown: 6.5, energy: 16.0, range: 26.0 }
+  glacial_surge: { damage: 9.5, cooldown: 9.5, energy: 24.0, range: 20.0 }
+  frozen_dragon: { damage: 12.5, cooldown: 12.5, energy: 32.0, range: 28.0 }
+  absolute_zero: { damage: 12.0, cooldown: 17.5, energy: 40.0, range: 11.5, freeze-seconds: 4.0 }
+  ice_skating: { damage: 2.0, cooldown: 6.0, energy: 16.0, range: 18.0, duration-seconds: 7.0 }
+
+  # === BUDDHA V1 (UNAWAKENED) ===
+  buddha_transform: { damage: 5.0, cooldown: 18.0, energy: 30.0, range: 5.5, duration-seconds: 25.0, scale-multiplier: 2.0, reach-bonus: 2.0 }
+  buddha_impact: { damage: 8.0, cooldown: 8.0, energy: 20.0, range: 7.0 }
+  buddha_leap: { damage: 9.5, cooldown: 11.0, energy: 26.0, range: 14.0 }
+  buddha_explosion: { damage: 11.5, cooldown: 16.0, energy: 36.0, range: 9.5 }
+  golden_dash: { damage: 5.5, cooldown: 9.0, energy: 18.0, range: 12.0 }
+
+  # === BUDDHA V2 (AWAKENED) ===
+  buddha_shift: { damage: 7.5, cooldown: 20.0, energy: 35.0, range: 7.5, duration-seconds: 35.0, scale-multiplier: 2.7, reach-bonus: 3.5 }
+  heavenly_impact: { damage: 11.0, cooldown: 8.5, energy: 24.0, range: 9.5 }
+  light_of_annihilation: { damage: 13.5, cooldown: 12.0, energy: 34.0, range: 30.0 }
+  twilight_of_the_gods: { damage: 14.5, cooldown: 18.5, energy: 44.0, range: 12.0 }
+  retribution_dash: { damage: 10.0, cooldown: 10.5, energy: 24.0, range: 16.0 }
+
+  # === GRAVITY (REWORKED) ===
+  gravity_singularity: { damage: 9.0, cooldown: 7.5, energy: 20.0, range: 26.0 }
+  orbital_chain: { damage: 4.2, cooldown: 10.5, energy: 26.0, range: 20.0, meteors: 5 }
+  gravitational_prison: { damage: 11.5, cooldown: 13.5, energy: 34.0, range: 10.0, duration-seconds: 3.5 }
+  asteroid_crash: { damage: 17.0, cooldown: 19.5, energy: 46.0, range: 30.0, radius: 10.5 }
+  boulder_flight: { damage: 7.0, cooldown: 5.5, energy: 15.0, range: 22.0, duration-seconds: 8.0 }
+
+messages:
+  prefix: "<gradient:#ff9a00:#ff3d00><bold>VEXOS FRUITS</bold></gradient> <dark_gray>»</dark_gray> "
+  no-permission: "<red>Bạn không có quyền sử dụng lệnh này."
+  on-cooldown: "<red>Kỹ năng <yellow><skill></yellow> đang hồi (<white><time>s</white>)."
+  not-enough-energy: "<red>Thiếu năng lượng! Cần <aqua><cost> EN</aqua>."
+  reload-success: "<green>Đã tải lại cấu hình VexosFruits v3 thành công!"

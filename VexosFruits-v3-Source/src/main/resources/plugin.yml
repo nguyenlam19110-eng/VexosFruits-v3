@@ -1,0 +1,32 @@
+name: VexosFruits
+version: '${project.version}'
+main: com.vexos.fruits.VexosFruits
+api-version: '1.21'
+author: VexosNetwork
+description: Blox-Fruits Accurate V1 & V2 Awakened 3D Combat System for Paper 1.21.4 - 1.21.11+
+softdepend: [WorldGuard]
+
+commands:
+  fruit:
+    description: Main command for VexosFruits
+    usage: /fruit <help|list|menu|give|item|awaken|unawaken|reload|debug>
+    aliases: [fruits, vf]
+    permission: vexosfruits.use
+
+permissions:
+  vexosfruits.admin:
+    description: Full administrative access to VexosFruits
+    default: op
+    children:
+      vexosfruits.use: true
+      vexosfruits.give: true
+      vexosfruits.reload: true
+  vexosfruits.use:
+    description: Allows using fruits, skills, and the fruit menu
+    default: true
+  vexosfruits.give:
+    description: Allows giving and awakening fruits for players
+    default: op
+  vexosfruits.reload:
+    description: Allows reloading VexosFruits configuration
+    default: op
